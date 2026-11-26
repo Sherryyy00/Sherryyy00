@@ -1,4 +1,4 @@
-# Hi, I'm Sheryar 👋
+# Hi, I'm Sheryar 
 
 MSc Data Science at **Teesside University** (UK), with a background in SAP ABAP development and freelance BI work.
 I like building data projects that end up in people's hands: live apps, dashboards and models with honest results.
