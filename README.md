@@ -1,6 +1,6 @@
 # Hi, I'm Sheryar 👋
 
-MSc Data Science student at **Teesside University** (UK), with a background in SAP ABAP development and freelance BI work.
+MSc Data Science at **Teesside University** (UK), with a background in SAP ABAP development and freelance BI work.
 I like building data projects that end up in people's hands: live apps, dashboards and models with honest results.
 
 📍 Stockton-on-Tees, UK · 💼 [LinkedIn](https://www.linkedin.com/in/sheryar-adil-001a92181)
