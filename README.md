@@ -9,7 +9,7 @@ I like building data projects that end up in people's hands: live apps, dashboar
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Scholarship Spy**](https://github.com/Sherryyy00/Scholarship-Spy) · [live demo](https://scholarship-spy.onrender.com) | Scrapes scholarships from official sources every night and ranks them against your CV or personal statement | Django, scikit-learn, PostgreSQL |
+| [**Scholarship Spy**](https://github.com/Sherryyy00/Scholarship-Spy-Showcase) · [live demo](https://scholarship-spy.onrender.com) | Scrapes scholarships from official sources every night and ranks them against your CV or personal statement | Django, scikit-learn, PostgreSQL |
 | [**LIFE Savers**](https://github.com/Sherryyy00/LIFE-Savers) | Connects blood donors with patients in Wah Cantt and Taxila, with privacy-first matching | Django, HTMX, Tailwind |
 | [**UK Courier Sentiment**](https://github.com/Sherryyy00/Shipment-Analysis) | What 3,500+ UK Trustpilot reviews say about Evri, DPD, Royal Mail and others, aspect by aspect | Python, NLP, Streamlit |
 | [**Remote Work Burnout**](https://github.com/Sherryyy00/remote-work-burnout-prediction) | Predicting burnout risk on a heavily imbalanced dataset, and why accuracy lies | scikit-learn, SMOTE |
